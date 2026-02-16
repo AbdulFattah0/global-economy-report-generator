@@ -1,0 +1,1 @@
+# YR_AM_GlobalEconomyReportGenerator
